@@ -5,9 +5,7 @@ from constants import PLAYER_RADIUS, LINE_WIDTH, PLAYER_TURN_SPEED, PLAYER_SPEED
 class Player(CircleShape):
     def __init__(self, x: float, y: float) -> None:
         super().__init__(x, y, PLAYER_RADIUS)
-        self.x = x
-        self.y = y
-        self.player_radius = PLAYER_RADIUS
+        self.radius = PLAYER_RADIUS
         self.rotation = 0
 
     def triangle(self) -> list[pygame.Vector2]:
